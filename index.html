@@ -33,6 +33,7 @@
       --pink: #FF2070;
       --mint: #00D48A;
       --blue: #0066FF;
+      --mario-red: #E52521;
       --radius-xl: 28px;
       --radius-lg: 20px;
       --font-display: 'Bebas Neue', sans-serif;
@@ -533,9 +534,41 @@
       opacity: 0.85;
     }
 
+    /* CARD MARIO */
+    .card-mario {
+      grid-column: span 7;
+    }
+
+    .card-mario .card-bg {
+      background: linear-gradient(135deg, #e52521 0%, #fbd000 100%);
+    }
+
+    .card-mario .card-overlay {
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.55) 0%, transparent 60%);
+    }
+
+    .card-mario .card-tag {
+      background: rgba(255, 255, 255, 0.25);
+      color: #fff;
+    }
+
+    .card-mario .card-name,
+    .card-mario .card-desc {
+      color: #fff;
+    }
+
+    .card-mario .card-btn {
+      background: #fff;
+      color: #e52521;
+    }
+
+    .card-mario .card-btn:hover {
+      box-shadow: 0 12px 36px rgba(229, 37, 33, 0.45);
+    }
+
     /* CARD 1 - Pixel Runner */
     .card-1 {
-      grid-column: span 7;
+      grid-column: span 5;
     }
 
     .card-1 .card-bg {
@@ -567,7 +600,7 @@
 
     /* CARD 1B - Water Runner */
     .card-waterrunner {
-      grid-column: span 5;
+      grid-column: span 6;
     }
 
     .card-waterrunner .card-bg {
@@ -599,7 +632,7 @@
 
     /* CARD 2 - Morpion */
     .card-2 {
-      grid-column: span 7;
+      grid-column: span 6;
     }
 
     .card-2 .card-bg {
@@ -1349,6 +1382,7 @@
         grid-template-columns: 1fr 1fr;
       }
 
+      .card-mario,
       .card-1,
       .card-waterrunner,
       .card-2,
@@ -1397,6 +1431,7 @@
         grid-template-columns: 1fr;
       }
 
+      .card-mario,
       .card-1,
       .card-waterrunner,
       .card-2,
@@ -1500,6 +1535,7 @@
 
     <div class="marquee-section">
       <div class="marquee-track">
+        <span class="accent">MARIO</span><span class="dot">✦</span>
         <span>PIXEL RUNNER</span><span class="dot">✦</span>
         <span class="accent">WATER RUNNER</span><span class="dot">✦</span>
         <span>MORPION</span><span class="dot">✦</span>
@@ -1518,7 +1554,26 @@
 
       <div class="games-grid">
 
-        <div class="game-card card-1 reveal" data-tilt>
+        <!-- NOUVELLE CARTE MARIO -->
+        <div class="game-card card-mario reveal" data-tilt>
+          <div class="card-inner game-card-inner">
+            <div class="card-bg"></div>
+            <div class="card-overlay"></div>
+            <div class="card-emoji">🍄</div>
+            <span class="card-tag">Aventure / Plateforme</span>
+            <h3 class="card-name">MARIO</h3>
+            <p class="card-desc">Parcours le Royaume Champignon, saute sur tes ennemis et collectionne les pièces dans cette aventure rétrogaming.</p>
+            <a href="https://maxence-dardenne.github.io/mario/" target="_blank" class="card-btn">
+              Jouer maintenant
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                <path d="M2 7H12M12 7L8 3M12 7L8 11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="game-card card-1 reveal reveal-delay-1" data-tilt>
           <div class="card-inner game-card-inner">
             <div class="card-bg"></div>
             <div class="card-overlay"></div>
@@ -1551,7 +1606,7 @@
           </div>
         </div>
 
-        <div class="game-card card-waterrunner reveal reveal-delay-1" data-tilt>
+        <div class="game-card card-waterrunner reveal" data-tilt>
           <div class="card-inner game-card-inner">
             <div class="card-bg"></div>
             <div class="card-overlay"></div>
@@ -1570,7 +1625,7 @@
           </div>
         </div>
 
-        <div class="game-card card-2 reveal" data-tilt>
+        <div class="game-card card-2 reveal reveal-delay-1" data-tilt>
           <div class="card-inner game-card-inner">
             <div class="card-bg"></div>
             <div class="card-overlay"></div>
@@ -1730,7 +1785,8 @@
           Entièrement conçu, codé et animé de zéro.</p>
         <div class="about-stats reveal reveal-delay-3">
           <div class="stat-item">
-            <div class="stat-num">10</div>
+            <!-- Mise à jour du compteur : 11 jeux créés au total -->
+            <div class="stat-num">11</div>
             <div class="stat-label">Jeux créés</div>
           </div>
           <div class="stat-item">
@@ -1787,6 +1843,7 @@
     </footer>
 
   </div>
+
   <script>
     /* ===== ANIMATED CANVAS BACKGROUND ===== */
 (function() {
