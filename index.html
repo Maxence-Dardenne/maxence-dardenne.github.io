@@ -886,6 +886,38 @@
       box-shadow: 0 12px 36px rgba(255, 75, 43, 0.45);
     }
 
+    /* CARD KART CHAMPION */
+    .card-kartchampion {
+      grid-column: span 12;
+    }
+
+    .card-kartchampion .card-bg {
+      background: linear-gradient(135deg, #0284C7 0%, #A3E635 100%);
+    }
+
+    .card-kartchampion .card-overlay {
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.5) 0%, transparent 60%);
+    }
+
+    .card-kartchampion .card-tag {
+      background: rgba(255, 255, 255, 0.25);
+      color: #fff;
+    }
+
+    .card-kartchampion .card-name,
+    .card-kartchampion .card-desc {
+      color: #fff;
+    }
+
+    .card-kartchampion .card-btn {
+      background: var(--dark);
+      color: #A3E635;
+    }
+
+    .card-kartchampion .card-btn:hover {
+      box-shadow: 0 12px 36px rgba(2, 132, 199, 0.45);
+    }
+
     /* Pixel decoration on runner card */
     .pixel-deco {
       position: absolute;
@@ -1392,7 +1424,8 @@
       .card-airconvers,
       .card-qrmax,
       .card-metrorush,
-      .card-htmlviewer {
+      .card-htmlviewer,
+      .card-kartchampion {
         grid-column: span 2;
       }
 
@@ -1441,7 +1474,8 @@
       .card-airconvers,
       .card-qrmax,
       .card-metrorush,
-      .card-htmlviewer {
+      .card-htmlviewer,
+      .card-kartchampion {
         grid-column: span 1;
       }
 
@@ -1773,6 +1807,25 @@
           </div>
         </div>
 
+        <!-- NOUVELLE CARTE KART CHAMPION -->
+        <div class="game-card card-kartchampion reveal reveal-delay-2" data-tilt>
+          <div class="card-inner game-card-inner">
+            <div class="card-bg"></div>
+            <div class="card-overlay"></div>
+            <div class="card-emoji">🏎️</div>
+            <span class="card-tag">Course / Vitesse</span>
+            <h3 class="card-name">KART<br>CHAMPION</h3>
+            <p class="card-desc">Enchaîne les virages à pleine vitesse, négocie tes trajectoires et vise la première place.</p>
+            <a href="https://maxence-dardenne.github.io/kart-champion/" target="_blank" class="card-btn">
+              Jouer maintenant
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                <path d="M2 7H12M12 7L8 3M12 7L8 11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -1785,8 +1838,7 @@
           Entièrement conçu, codé et animé de zéro.</p>
         <div class="about-stats reveal reveal-delay-3">
           <div class="stat-item">
-            <!-- Mise à jour du compteur : 11 jeux créés au total -->
-            <div class="stat-num">11</div>
+            <div class="stat-num">12</div>
             <div class="stat-label">Jeux créés</div>
           </div>
           <div class="stat-item">
